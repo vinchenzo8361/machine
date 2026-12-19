@@ -8,7 +8,6 @@ export default defineConfig({
       output: {
         manualChunks: {
           react: ['react', 'react-dom'],
-          graph: ['d3-force'],
           storage: ['dexie', 'zustand'],
         },
       },
